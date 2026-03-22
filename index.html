@@ -1,28 +1,23 @@
 <!doctype html>
 <html lang="en">
-    <!-- based on the awesome-landing-pages template by PaulleDemon:
-         https://github.com/PaulleDemon/awesome-landing-pages/tree/main/src/saas/SaaS-AI
-         -->
     <head>
         <meta charset="UTF-8" />
         <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-        <title>thawts.app</title>
-        <meta name="description" content="" />
+        <title>thawts — capture thoughts, free your mind</title>
+        <meta name="description" content="Thawts is a minimalist thought capture tool for macOS and terminal. Press a hotkey, type, hit Enter. Your thoughts stay local — nothing leaves your machine." />
         <link
             rel="shortcut icon"
             href="./assets/logo/logo.png"
             type="image/x-icon"
         />
 
-        <!-- Open Graph / Facebook -->
-        <meta property="og:title" content="thawts.app" />
-        <meta property="og:description" content="" />
+        <!-- Open Graph -->
+        <meta property="og:title" content="thawts — capture thoughts, free your mind" />
+        <meta property="og:description" content="Press Ctrl+Shift+Space, type what's in your head, hit Enter. Done. Available as a macOS menu bar app and a cross-platform terminal TUI." />
         <meta property="og:type" content="website" />
         <meta property="og:url" content="https://www.thawts.app/" />
-        <!--Replace with the current website url-->
-        <meta property="og:image" content="" />
+        <meta property="og:image" content="https://www.thawts.app/assets/images/home/dashboard.png" />
 
-        <!-- <link rel="stylesheet" href="../../tailwind-css/tailwind-runtime.css" /> -->
         <link rel="stylesheet" href="./css/tailwind-build.css">
         <link rel="stylesheet" href="css/index.css" />
 
@@ -37,7 +32,6 @@
     </head>
     <body class="tw-flex tw-font-mono tw-min-h-[100vh] tw-flex-col tw-bg-[#181B20] tw-text-white">
 
-
         <header
             class="lg:tw-justify-around tw-max-w-lg:tw-px-4 tw-max-w-lg:tw-mr-auto tw-absolute tw-top-0 tw-z-20 tw-flex tw-h-[60px] tw-w-full tw-bg-opacity-0 tw-px-[5%]
                     tw-text-white"
@@ -45,7 +39,7 @@
             <a class="tw-h-[50px] tw-w-[50px] tw-p-[4px]" href="">
                 <img
                     src="./assets/logo/logo.png"
-                    alt="logo"
+                    alt="thawts logo"
                     class="tw-object tw-h-full tw-w-full"
                 />
             </a>
@@ -56,16 +50,16 @@
                 <div
                     class="tw-flex tw-h-full tw-w-max tw-gap-5 tw-text-base tw-text-white max-lg:tw-mt-[30px] max-lg:tw-flex-col max-lg:tw-place-items-end max-lg:tw-gap-5 lg:tw-mx-auto lg:tw-place-items-center"
                 >
-                    <a class="header-links" href=""> About </a>
                     <a class="header-links" href="#features"> Features </a>
-                    <a class="header-links" href="#contact"> Contact </a>
+                    <a class="header-links" href="#download"> Install </a>
+                    <a class="header-links" href="https://github.com/thawts/thawts"> GitHub </a>
                 </div>
                 <div
                     class="tw-mx-4 tw-flex tw-place-items-center tw-gap-[20px] tw-text-base max-md:tw-w-full max-md:tw-flex-col max-md:tw-place-content-center"
                 >
                     <a
-                        href=""
-                        aria-label="signup"
+                        href="https://github.com/thawts/thawts/releases/latest"
+                        aria-label="download"
                         class="tw-rounded-full tw-bg-secondary tw-px-3 tw-py-2 tw-text-white tw-transition-transform tw-duration-[0.3s] hover:tw-translate-x-2"
                     >
                         <span>Download</span>
@@ -101,8 +95,8 @@
                     <div
                         class="reveal-up tw-mt-10 tw-max-w-[450px] tw-p-2 tw-text-center max-lg:tw-max-w-full"
                     >
-                        Press <strong>Ctrl + Space</strong>, <br />
-                        type what’s in your head, <br />
+                        Press <strong>Ctrl+Shift+Space</strong>, <br />
+                        type what's in your head, <br />
                         hit <strong>Enter</strong>. Done.<br /><br />
                         No editing. No deleting. No formatting. <br />
                         Just your thoughts — exactly as they arrive.
@@ -119,9 +113,10 @@
                         </a>
                         <a
                             class="btn !tw-bg-white !tw-text-secondary tw-transition-transform tw-duration-[0.3s] hover:tw-scale-x-[1.03]"
-                            href="#contact"
+                            href="https://github.com/thawts/thawts"
                         >
-                            <span>Contact us</span>
+                            <i class="bi bi-github tw-mr-1"></i>
+                            <span>View on GitHub</span>
                         </a>
                     </div>
 
@@ -138,7 +133,7 @@
                     id="dashboard">
                         <img
                             src="./assets/images/home/dashboard.png"
-                            alt="dashboard"
+                            alt="thawts capture window"
                             class="tw-h-full tw-w-full tw-object-cover  max-lg:tw-object-contain"
                         />
                     </div>
@@ -146,11 +141,11 @@
             </div>
         </section>
 
+        <!-- Two modes -->
         <section
             class="tw-relative tw-flex tw-w-full tw-min-h-[80vh] tw-max-w-[100vw] tw-flex-col tw-place-content-center
             tw-place-items-center tw-overflow-hidden tw-p-6"
         >
-
             <div
                 class="reveal-up tw-flex tw-min-h-[60vh] tw-place-content-center tw-place-items-center
                         tw-gap-[10%] max-lg:tw-flex-col max-lg:tw-gap-10"
@@ -159,8 +154,8 @@
                     <div class="tw-max-h-[650px] tw-max-w-[850px] tw-overflow-hidden tw-rounded-lg
                                 tw-shadow-lg tw-shadow-[rgba(170,49,233,0.44021358543417366)]">
                         <img
-                            src="./assets/images/home/coding.png"
-                            alt="coding"
+                            src="./assets/images/home/dashboard.png"
+                            alt="thawts menu bar app"
                             class="tw-h-full tw-w-full tw-object-cover"
                         />
                     </div>
@@ -168,90 +163,97 @@
                 <div
                     class="tw-mt-6 tw-flex tw-max-w-[450px] tw-flex-col tw-gap-4"
                 >
-                    <h3 class="tw-text-4xl max-md:tw-text-2xl tw-font-medium">Streamlined Coding</h3>
+                    <h3 class="tw-text-4xl max-md:tw-text-2xl tw-font-medium">Two ways to capture</h3>
 
                     <div class="tw-mt-4 tw-flex tw-flex-col tw-gap-3">
                         <h4 class="tw-text-xl tw-font-medium">
                             <i class="bi bi-check-all !tw-text-2xl"></i>
-                            AI powered
+                            Menu bar app (macOS)
                         </h4>
                         <span class="tw-text-lg tw-text-gray-300">
-                            Lorem ipsum dolor sit amet, consectetur adipisicing
-                            elit. Reiciendis commodi temporibus at? Aspernatur,
-                            a necessitatibus?
+                            Lives quietly in your menu bar. Press <strong>Ctrl+Shift+Space</strong> from any app to open the capture window. No Dock icon. Zero distraction.
                         </span>
                     </div>
                     <div class="tw-mt-4 tw-flex tw-flex-col tw-gap-3">
                         <h4 class="tw-text-xl tw-font-medium">
                             <i class="bi bi-check-all !tw-text-2xl"></i>
-                            Locally run
+                            Terminal TUI (macOS, Linux, Windows)
                         </h4>
                         <span class="tw-text-lg tw-text-gray-300">
-                            Lorem ipsum dolor sit amet, consectetur adipisicing
-                            elit. Reiciendis commodi temporibus at? Aspernatur,
-                            a necessitatibus?
+                            Run <code>thawts --tui</code> in any terminal. Same capture-and-review workflow, anywhere you have a shell.
                         </span>
                     </div>
                 </div>
             </div>
-
         </section>
 
+        <!-- Local-first -->
         <section
             class="tw-relative tw-flex tw-w-full tw-min-h-[80vh] tw-max-w-[100vw] tw-flex-col tw-place-content-center
             tw-place-items-center tw-overflow-hidden tw-p-6"
         >
-
             <div
                 class="reveal-up tw-flex tw-min-h-[60vh] tw-place-content-center tw-place-items-center
                         tw-gap-[10%] max-lg:tw-flex-col max-lg:tw-gap-10"
             >
-
                 <div
                     class="tw-mt-6 tw-flex tw-max-w-[450px] tw-flex-col tw-gap-4"
                 >
-                    <h3 class="tw-text-4xl max-md:tw-text-2xl tw-font-medium">Powerful Version control</h3>
+                    <h3 class="tw-text-4xl max-md:tw-text-2xl tw-font-medium">Your data, your device</h3>
 
                     <div class="tw-mt-4 tw-flex tw-flex-col tw-gap-3">
                         <h4 class="tw-text-xl tw-font-medium">
                             <i class="bi bi-check-all !tw-text-2xl"></i>
-                            Git
+                            Fully local
                         </h4>
                         <span class="tw-text-lg tw-text-gray-300">
-                            Lorem ipsum dolor sit amet, consectetur adipisicing
-                            elit. Reiciendis commodi temporibus at? Aspernatur,
-                            a necessitatibus?
+                            All thoughts are stored in a single SQLite file at <code>~/.thawts/thawts.db</code>. No account. No cloud. Nothing leaves your machine.
                         </span>
                     </div>
                     <div class="tw-mt-4 tw-flex tw-flex-col tw-gap-3">
                         <h4 class="tw-text-xl tw-font-medium">
                             <i class="bi bi-check-all !tw-text-2xl"></i>
-                            Github
+                            Open source
                         </h4>
                         <span class="tw-text-lg tw-text-gray-300">
-                            Lorem ipsum dolor sit amet, consectetur adipisicing
-                            elit. Reiciendis commodi temporibus at? Aspernatur,
-                            a necessitatibus?
+                            MIT licensed. Read the code, fork it, or contribute at <a href="https://github.com/thawts/thawts" class="tw-text-primary">github.com/thawts/thawts</a>.
                         </span>
                     </div>
                 </div>
 
                 <div class="tw-flex">
-                    <div class="tw-max-h-[650px] tw-max-w-[850px] tw-overflow-hidden tw-rounded-lg
-                                tw-shadow-lg tw-shadow-[rgba(170,49,233,0.44021358543417366)]">
-                        <img
-                            src="./assets/images/home/git.png"
-                            alt="coding"
-                            class="tw-h-full tw-w-full tw-object-cover"
-                        />
+                    <div class="tw-flex tw-flex-col tw-gap-4 tw-max-w-[400px] tw-w-full tw-p-6 tw-rounded-xl tw-bg-[#1e2229] tw-font-mono tw-text-sm tw-text-gray-300 tw-shadow-lg tw-shadow-[rgba(170,49,233,0.2)]">
+                        <div class="tw-text-primary tw-text-xs tw-uppercase tw-tracking-wider">~/.thawts/thawts.db</div>
+                        <div class="tw-flex tw-flex-col tw-gap-2">
+                            <div class="tw-flex tw-gap-3 tw-items-start">
+                                <span class="tw-text-gray-500 tw-shrink-0">→</span>
+                                <span>ship the new onboarding flow</span>
+                            </div>
+                            <div class="tw-flex tw-gap-3 tw-items-start">
+                                <span class="tw-text-gray-500 tw-shrink-0">→</span>
+                                <span>call mom on sunday</span>
+                            </div>
+                            <div class="tw-flex tw-gap-3 tw-items-start">
+                                <span class="tw-text-gray-500 tw-shrink-0">→</span>
+                                <span>look into that weird latency spike</span>
+                            </div>
+                            <div class="tw-flex tw-gap-3 tw-items-start">
+                                <span class="tw-text-gray-500 tw-shrink-0">→</span>
+                                <span>refactor auth middleware before next release</span>
+                            </div>
+                            <div class="tw-flex tw-gap-3 tw-items-start">
+                                <span class="tw-text-primary tw-shrink-0">▌</span>
+                                <span class="tw-opacity-50">_</span>
+                            </div>
+                        </div>
                     </div>
                 </div>
-
             </div>
-
         </section>
 
+        <!-- Features -->
         <section
+            id="features"
             class="tw-relative tw-flex tw-w-full tw-max-w-[100vw] tw-min-h-[100vh] tw-flex-col tw-place-content-center tw-place-items-center tw-overflow-hidden tw-p-6"
         >
             <div
@@ -261,9 +263,9 @@
                     class="reveal-up tw-mt-5 tw-flex tw-flex-col tw-gap-3 tw-text-center"
                 >
                     <h3 class="tw-text-xl tw-text-primary">
-                        Features loved by our clients
+                        Built to stay out of your way
                     </h3>
-                    <h2 class="tw-text-4xl tw-font-semibold">Core features</h2>
+                    <h2 class="tw-text-4xl tw-font-semibold">Features</h2>
                 </div>
                 <div
                     class="tw-mt-6 tw-flex tw-max-w-[60%] tw-flex-wrap tw-place-content-center tw-gap-2 max-lg:tw-flex-col"
@@ -271,488 +273,96 @@
                     <div
                         class="reveal-up tw-flex tw-h-[250px] tw-w-[350px] tw-flex-col tw-gap-2 tw-p-4 tw-text-center"
                     >
-                        <!-- <img src="./assets/images/home/sample.jpg"
-                                alt="feature1"> -->
-                        <i
-                            class="bi bi-boombox-fill tw-text-5xl tw-text-primary"
-                        ></i>
-                        <h3 class="tw-text-2xl tw-font-semibold">Feature 1</h3>
+                        <i class="bi bi-lightning-fill tw-text-5xl tw-text-primary"></i>
+                        <h3 class="tw-text-2xl tw-font-semibold">Instant capture</h3>
                         <div class="tw-text-gray-300">
-                            Lorem ipsum dolor sit amet consectetur, adipisicing
-                            elit. Quos, voluptates numquam quam expedita
-                            mollitia possimus. Quos tempora placeat pariatur
-                            est!
+                            Global hotkey brings up the capture window from anywhere. Type, press Enter, and you're back to what you were doing.
                         </div>
                     </div>
                     <div
                         class="reveal-up tw-flex tw-h-[250px] tw-w-[350px] tw-flex-col tw-gap-2 tw-p-4 tw-text-center"
                     >
-                        <!-- <img src="./assets/images/home/sample.jpg"
-                                alt="feature1"> -->
-                        <i
-                            class="bi bi-award-fill tw-text-5xl tw-text-primary"
-                        ></i>
-                        <h3 class="tw-text-2xl tw-font-semibold">Feature 2</h3>
+                        <i class="bi bi-search tw-text-5xl tw-text-primary"></i>
+                        <h3 class="tw-text-2xl tw-font-semibold">Search &amp; review</h3>
                         <div class="tw-text-gray-300">
-                            Lorem ipsum dolor sit amet consectetur, adipisicing
-                            elit. Quos, voluptates numquam quam expedita
-                            mollitia possimus. Quos tempora placeat pariatur
-                            est!
+                            Flip to review mode to browse, search, edit, or delete your thoughts. Find anything fast with full-text search.
                         </div>
                     </div>
                     <div
                         class="reveal-up tw-flex tw-h-[250px] tw-w-[350px] tw-flex-col tw-gap-2 tw-p-4 tw-text-center"
                     >
-                        <!-- <img src="./assets/images/home/sample.jpg"
-                                alt="feature1"> -->
-                        <i
-                            class="bi bi-book-fill tw-text-5xl tw-text-primary"
-                        ></i>
-                        <h3 class="tw-text-2xl tw-font-semibold">Feature 3</h3>
+                        <i class="bi bi-hdd-fill tw-text-5xl tw-text-primary"></i>
+                        <h3 class="tw-text-2xl tw-font-semibold">Local SQLite</h3>
                         <div class="tw-text-gray-300">
-                            Lorem ipsum dolor sit amet consectetur, adipisicing
-                            elit. Quos, voluptates numquam quam expedita
-                            mollitia possimus. Quos tempora placeat pariatur
-                            est!
+                            One plain SQLite file. Back it up, sync it yourself, or just leave it alone. No proprietary format, no lock-in.
                         </div>
                     </div>
                     <div
                         class="reveal-up tw-flex tw-h-[250px] tw-w-[350px] tw-flex-col tw-gap-2 tw-p-4 tw-text-center"
                     >
-                        <!-- <img src="./assets/images/home/sample.jpg"
-                                alt="feature1"> -->
-                        <i
-                            class="bi bi-briefcase-fill tw-text-5xl tw-text-primary"
-                        ></i>
-                        <h3 class="tw-text-2xl tw-font-semibold">Feature 4</h3>
+                        <i class="bi bi-terminal-fill tw-text-5xl tw-text-primary"></i>
+                        <h3 class="tw-text-2xl tw-font-semibold">Terminal TUI</h3>
                         <div class="tw-text-gray-300">
-                            Lorem ipsum dolor sit amet consectetur, adipisicing
-                            elit. Quos, voluptates numquam quam expedita
-                            mollitia possimus. Quos tempora placeat pariatur
-                            est!
+                            Full capture and review experience in the terminal. Works on macOS, Linux, and Windows — wherever you have a shell.
                         </div>
                     </div>
                     <div
                         class="reveal-up tw-flex tw-h-[250px] tw-w-[350px] tw-flex-col tw-gap-2 tw-p-4 tw-text-center"
                     >
-                        <!-- <img src="./assets/images/home/sample.jpg"
-                                alt="feature1"> -->
-                        <i
-                            class="bi bi-credit-card-2-front-fill tw-text-5xl tw-text-primary"
-                        ></i>
-                        <h3 class="tw-text-2xl tw-font-semibold">Feature 5</h3>
+                        <i class="bi bi-apple tw-text-5xl tw-text-primary"></i>
+                        <h3 class="tw-text-2xl tw-font-semibold">Menu bar app</h3>
                         <div class="tw-text-gray-300">
-                            Lorem ipsum dolor sit amet consectetur, adipisicing
-                            elit. Quos, voluptates numquam quam expedita
-                            mollitia possimus. Quos tempora placeat pariatur
-                            est!
+                            The macOS GUI lives in your menu bar — no Dock clutter. Auto-hides when you click away. Signed and notarized.
                         </div>
                     </div>
                     <div
                         class="reveal-up tw-flex tw-h-[250px] tw-w-[350px] tw-flex-col tw-gap-2 tw-p-4 tw-text-center"
                     >
-                        <!-- <img src="./assets/images/home/sample.jpg"
-                            alt="feature1"> -->
-                        <i class="bi bi-fire tw-text-5xl tw-text-primary"></i>
-                        <h3 class="tw-text-2xl tw-font-semibold">Feature 6</h3>
+                        <i class="bi bi-shield-lock-fill tw-text-5xl tw-text-primary"></i>
+                        <h3 class="tw-text-2xl tw-font-semibold">Private by default</h3>
                         <div class="tw-text-gray-300">
-                            Lorem ipsum dolor sit amet consectetur, adipisicing
-                            elit. Quos, voluptates numquam quam expedita
-                            mollitia possimus. Quos tempora placeat pariatur
-                            est!
+                            No account, no telemetry, no network requests. Your thoughts never leave your device.
                         </div>
                     </div>
                 </div>
             </div>
         </section>
 
-        <!-- testimonial section
+        <!-- Install -->
         <section
-            class="tw-mt-5 tw-flex tw-w-full tw-min-h-[100vh] tw-flex-col tw-place-content-center tw-place-items-center tw-p-[2%]"
+            id="download"
+            class="tw-relative tw-flex tw-w-full tw-max-w-[100vw] tw-min-h-[60vh] tw-flex-col tw-place-content-center tw-place-items-center tw-overflow-hidden tw-p-6"
         >
-            <h3
-                class="tw-text-3xl tw-font-medium tw-text-primary max-md:tw-text-2xl"
-            >
-                Loved by our clients
-            </h3>
+            <div class="reveal-up tw-flex tw-flex-col tw-place-items-center tw-gap-6 tw-text-center">
+                <h2 class="tw-text-4xl tw-font-semibold">Install</h2>
 
-            <div
-                class="tw-mt-8 tw-gap-10 tw-space-y-8 max-md:tw-columns-1 lg:tw-columns-2 xl:tw-columns-3"
-            >
-                <div
-                    class="reveal-up tw-flex tw-border-[#333a44] tw-bg-[#1d2127] tw-border-[1px] tw-h-fit tw-w-[350px] tw-break-inside-avoid tw-flex-col tw-rounded-lg tw-p-4 max-lg:tw-w-[320px]"
-                >
-                    <div class="tw-flex tw-place-items-center tw-gap-3">
-                        <div
-                            class="tw-h-[50px] tw-w-[50px] tw-overflow-hidden tw-rounded-full tw-border-[2px] tw-border-solid tw-border-primary"
-                        >
-                            <img
-                                src="./assets/images/people/women.jpg"
-                                class="tw-h-full tw-w-full tw-object-cover"
-                                alt="women"
-                            />
-                        </div>
-                        <div class="tw-flex tw-flex-col tw-gap-1">
-                            <div class="tw-font-semibold">Trich B</div>
-                            <div class="tw-text-gray-400">AMI, ceo</div>
+                <div class="tw-flex tw-gap-8 tw-flex-wrap tw-place-content-center">
+                    <div class="tw-flex tw-flex-col tw-gap-4 tw-max-w-[420px] tw-w-full">
+                        <h3 class="tw-text-xl tw-font-medium tw-text-primary">Homebrew</h3>
+                        <div class="tw-flex tw-flex-col tw-gap-3 tw-text-left tw-bg-[#1e2229] tw-rounded-xl tw-p-5 tw-font-mono tw-text-sm">
+                            <div class="tw-text-gray-500 tw-text-xs"># macOS GUI app</div>
+                            <div class="tw-text-gray-200">brew install --cask thawts</div>
+                            <div class="tw-mt-2 tw-text-gray-500 tw-text-xs"># CLI/TUI (macOS + Linux)</div>
+                            <div class="tw-text-gray-200">brew tap thawts/tap</div>
+                            <div class="tw-text-gray-200">brew install thawts</div>
                         </div>
                     </div>
-                    <p class="tw-mt-4  tw-text-gray-300">
-                        Lorem ipsum dolor sit amet consectetur, adipisicing
-                        elit. Beatae, vero.
-                    </p>
-                </div>
-                <div
-                    class="reveal-up tw-flex tw-border-[#333a44] tw-bg-[#1d2127] tw-border-[1px] tw-h-fit tw-w-[350px] tw-break-inside-avoid tw-flex-col tw-rounded-lg tw-p-4 max-lg:tw-w-[320px]"
-                >
-                    <div class="tw-flex tw-place-items-center tw-gap-3">
-                        <div
-                            class="tw-h-[50px] tw-w-[50px] tw-overflow-hidden tw-rounded-full tw-border-[2px] tw-border-solid tw-border-primary"
-                        >
-                            <img
-                                src="./assets/images/people/man.jpg"
-                                class="tw-h-full tw-w-full tw-object-cover"
-                                alt="man"
-                            />
-                        </div>
-                        <div class="tw-flex tw-flex-col tw-gap-1">
-                            <div class="tw-font-semibold">John B</div>
-                            <div class="tw-text-gray-400">ABC, cto</div>
+                    <div class="tw-flex tw-flex-col tw-gap-4 tw-max-w-[420px] tw-w-full">
+                        <h3 class="tw-text-xl tw-font-medium tw-text-primary">Direct download</h3>
+                        <div class="tw-flex tw-flex-col tw-gap-3 tw-text-left tw-bg-[#1e2229] tw-rounded-xl tw-p-5 tw-text-sm">
+                            <p class="tw-text-gray-300">Grab the latest binary for your platform from GitHub Releases.</p>
+                            <a
+                                href="https://github.com/thawts/thawts/releases/latest"
+                                class="btn tw-mt-2 tw-w-fit tw-transition-transform tw-duration-[0.3s] hover:tw-scale-x-[1.03]"
+                            >
+                                <i class="bi bi-download tw-mr-2"></i>
+                                GitHub Releases
+                            </a>
                         </div>
                     </div>
-                    <p class="tw-mt-4 tw-text-gray-300">
-                        Lorem ipsum dolor sit amet consectetur adipisicing elit.
-                        Inventore deserunt delectus consectetur enim cupiditate
-                        ab nemo voluptas repellendus qui quas..
-                    </p>
-                </div>
-                <div
-                    class="reveal-up tw-flex tw-border-[#333a44] tw-bg-[#1d2127] tw-border-[1px] tw-h-fit tw-w-[350px] tw-break-inside-avoid tw-flex-col tw-rounded-lg tw-p-4 max-lg:tw-w-[320px]"
-                >
-                    <div class="tw-flex tw-place-items-center tw-gap-3">
-                        <div
-                            class="tw-h-[50px] tw-w-[50px] tw-overflow-hidden tw-rounded-full tw-border-[2px] tw-border-solid tw-border-primary"
-                        >
-                            <img
-                                src="./assets/images/people/man2.jpg"
-                                class="tw-h-full tw-w-full tw-object-cover"
-                                alt="man"
-                            />
-                        </div>
-                        <div class="tw-flex tw-flex-col tw-gap-1">
-                            <div class="tw-font-semibold">Mante</div>
-                            <div class="tw-text-gray-400">xyz, cto</div>
-                        </div>
-                    </div>
-                    <p class="tw-mt-4 tw-text-gray-300">
-                        Lorem ipsum dolor sit amet consectetur adipisicing elit.
-                        Quidem, numquam.
-                    </p>
-                </div>
-                <div
-                    class="reveal-up tw-flex tw-border-[#333a44] tw-bg-[#1d2127] tw-border-[1px] tw-h-fit tw-w-[350px] tw-break-inside-avoid tw-flex-col tw-rounded-lg tw-p-4 max-lg:tw-w-[320px]"
-                >
-                    <div class="tw-flex tw-place-items-center tw-gap-3">
-                        <div
-                            class="tw-h-[50px] tw-w-[50px] tw-overflow-hidden tw-rounded-full tw-border-[2px] tw-border-solid tw-border-primary"
-                        >
-                            <img
-                                src="./assets/images/people/women.jpg"
-                                class="tw-h-full tw-w-full tw-object-cover"
-                                alt="man"
-                            />
-                        </div>
-                        <div class="tw-flex tw-flex-col tw-gap-1">
-                            <div class="tw-font-semibold">Lara</div>
-                            <div class="tw-text-gray-400">xz, cto</div>
-                        </div>
-                    </div>
-                    <p class="tw-mt-4 tw-text-gray-300">
-                        Lorem ipsum dolor, sit amet consectetur adipisicing
-                        elit. Soluta, saepe illum. Dicta quisquam praesentium
-                        quod!
-                    </p>
-                </div>
-                <div
-                    class="reveal-up tw-flex tw-h-fit tw-border-[#333a44] tw-bg-[#1d2127] tw-border-[1px] tw-w-[350px] tw-break-inside-avoid tw-flex-col tw-rounded-lg tw-p-4 max-lg:tw-w-[320px]"
-                >
-                    <div class="tw-flex tw-place-items-center tw-gap-3">
-                        <div
-                            class="tw-h-[50px] tw-w-[50px] tw-overflow-hidden tw-rounded-full tw-border-[2px] tw-border-solid tw-border-primary"
-                        >
-                            <img
-                                src="./assets/images/people/man.jpg"
-                                class="tw-h-full tw-w-full tw-object-cover"
-                                alt="man"
-                            />
-                        </div>
-                        <div class="tw-flex tw-flex-col tw-gap-1">
-                            <div class="tw-font-semibold">James</div>
-                            <div class="tw-text-gray-400">app, cto</div>
-                        </div>
-                    </div>
-                    <p class="tw-mt-4 tw-text-gray-300">
-                        Lorem ipsum dolor sit amet, consectetur adipisicing
-                        elit. Fuga accusamus non enim debitis rem neque beatae
-                        explicabo corrupti porro ullam?
-                    </p>
-                </div>
-                <div
-                    class="reveal-up tw-flex tw-border-[#333a44] tw-bg-[#1d2127] tw-border-[1px] tw-h-fit tw-w-[350px] tw-break-inside-avoid tw-flex-col tw-rounded-lg tw-p-4 max-lg:tw-w-[320px]"
-                >
-                    <div class="tw-flex tw-place-items-center tw-gap-3">
-                        <div
-                            class="tw-h-[50px] tw-w-[50px] tw-overflow-hidden tw-rounded-full tw-border-[2px] tw-border-solid tw-border-primary"
-                        >
-                            <img
-                                src="./assets/images/people/man2.jpg"
-                                class="tw-h-full tw-w-full tw-object-cover"
-                                alt="man"
-                            />
-                        </div>
-                        <div class="tw-flex tw-flex-col tw-gap-1">
-                            <div class="tw-font-semibold">Ron</div>
-                            <div class="tw-text-gray-400">
-                                marketplace, cto
-                            </div>
-                        </div>
-                    </div>
-                    <p class="tw-mt-4 tw-text-gray-300">
-                        Lorem ipsum dolor sit amet, consectetur adipisicing
-                        elit. Fuga accusamus non enim debitis rem neque beatae
-                        explicabo corrupti porro ullam?
-                    </p>
                 </div>
             </div>
         </section>
-        -->
-
-        <!-- pricing section
-        <section
-            class="tw-mt-5 tw-flex tw-w-full tw-flex-col tw-place-items-center tw-p-[2%]"
-            id="pricing"
-        >
-            <h3
-                class="tw-text-3xl tw-font-medium tw-text-primary max-md:tw-text-2xl"
-            >
-                Simple pricing
-            </h3>
-
-            <div
-                class="tw-mt-10 tw-flex tw-flex-wrap tw-place-content-center tw-gap-8 max-lg:tw-flex-col"
-            >
-                <div
-                    class="reveal-up tw-flex tw-border-[#333a44] tw-bg-[#1d2127] tw-border-[1px] tw-w-[380px] tw-flex-col tw-place-items-center tw-gap-2 tw-rounded-lg tw-p-8 tw-shadow-xl max-lg:tw-w-[320px]"
-                >
-                    <h3 class="">
-                        <span class="tw-text-5xl tw-font-semibold">$0</span>
-                        <span class="tw-text-2xl tw-text-gray-400">/mo</span>
-                    </h3>
-                    <p class="tw-mt-3 tw-text-center tw-text-gray-300">
-                        Lorem ipsum dolor sit amet consectetur adipisicing elit.
-                        Ab, explicabo!
-                    </p>
-                    <hr />
-                    <ul
-                        class="tw-mt-4 tw-flex tw-flex-col tw-gap-2 tw-text-center tw-text-lg tw-text-gray-200"
-                    >
-                        <li>Lorem ipsum dolor sit amet.</li>
-                        <li>Lorem, ipsum.</li>
-                        <li>Lorem, ipsum dolor.</li>
-                        <li>Lorem ipsum dolor sit.</li>
-                    </ul>
-                    <a
-                        href="http://"
-                        class="btn tw-mt-8 !tw-w-full tw-transition-transform tw-duration-[0.3s] hover:tw-scale-x-[1.02]"
-                    >
-                        Get now
-                    </a>
-                </div>
-                <div
-                    class="reveal-up tw-flex tw-bg-[#1d2127] tw-w-[380px] tw-flex-col tw-place-items-center tw-gap-2 tw-rounded-lg tw-border-2 tw-border-primary tw-p-8 tw-shadow-xl max-lg:tw-w-[320px]"
-                >
-                    <h3 class="">
-                        <span class="tw-text-5xl tw-font-semibold">$0</span>
-                        <span class="tw-text-2xl tw-text-gray-400">/mo</span>
-                    </h3>
-                    <p class="tw-mt-3 tw-text-center tw-text-gray-300">
-                        Lorem ipsum dolor sit amet consectetur adipisicing elit.
-                        Ab, explicabo!
-                    </p>
-                    <hr />
-                    <ul
-                        class="tw-mt-4 tw-flex tw-flex-col tw-gap-2 tw-text-center tw-text-lg tw-text-gray-200"
-                    >
-                        <li>Lorem ipsum dolor sit amet.</li>
-                        <li>Lorem, ipsum.</li>
-                        <li>Lorem, ipsum dolor.</li>
-                        <li>Lorem ipsum dolor sit.</li>
-                    </ul>
-                    <a
-                        href="http://"
-                        class="btn tw-mt-8 !tw-w-full tw-transition-transform tw-duration-[0.3s] hover:tw-scale-x-[1.02]"
-                    >
-                        Get now
-                    </a>
-                </div>
-                <div
-                    class="reveal-up tw-flex tw-border-[#333a44] tw-bg-[#1d2127] tw-w-[380px] tw-flex-col tw-place-items-center tw-gap-2 tw-rounded-lg tw-p-8 tw-shadow-xl max-lg:tw-w-[320px]"
-                >
-                    <h3 class="">
-                        <span class="tw-text-5xl tw-font-semibold">$0</span>
-                        <span class="tw-text-2xl tw-text-gray-400">/mo</span>
-                    </h3>
-                    <p class="tw-mt-3 tw-text-center tw-text-gray-300">
-                        Lorem ipsum dolor sit amet consectetur adipisicing elit.
-                        Ab, explicabo!
-                    </p>
-                    <hr />
-                    <ul
-                        class="tw-mt-4 tw-flex tw-flex-col tw-gap-2 tw-text-center tw-text-lg tw-text-gray-200"
-                    >
-                        <li>Lorem ipsum dolor sit amet.</li>
-                        <li>Lorem, ipsum.</li>
-                        <li>Lorem, ipsum dolor.</li>
-                        <li>Lorem ipsum dolor sit.</li>
-                    </ul>
-                    <a
-                        href="http://"
-                        class="btn tw-mt-8 !tw-w-full tw-transition-transform tw-duration-[0.3s] hover:tw-scale-x-[1.02]"
-                    >
-                        Get now
-                    </a>
-                </div>
-            </div>
-        </section>
-        -->
-
-        <!-- articles section
-        <section
-            class="tw-mt-5 tw-flex tw-w-full tw-min-h-[80vh] tw-flex-col tw-place-content-center tw-place-items-center tw-p-[2%] max-lg:tw-p-3"
-        >
-            <h3
-                class="reveal-up tw-text-center tw-text-4xl tw-font-medium max-md:tw-text-2xl"
-            >
-                Read our articles ✨
-            </h3>
-
-            <div
-                class="reveal-up tw-mt-10 tw-flex tw-flex-wrap tw-place-content-center tw-gap-10 max-lg:tw-flex-col"
-            >
-                <a
-                    href=""
-                    class="tw-flex tw-h-[400px] tw-w-[350px] tw-flex-col tw-gap-2 tw-overflow-clip tw-rounded-lg tw-border-[#333a44] tw-bg-[#1d2127] tw-border-[1px] tw-p-4 tw-shadow-xl max-lg:tw-w-[300px]"
-                >
-                    <div
-                        class="tw-h-[200px] tw-w-full tw-overflow-hidden tw-rounded-md"
-                    >
-                        <img
-                            src="./assets/images/home/forest.jpg"
-                            alt="article image"
-                            class="tw-h-full tw-w-full tw-object-cover"
-                            srcset=""
-                        />
-                    </div>
-                    <h3 class="tw-text-2xl tw-font-semibold max-md:tw-text-xl">
-                        Article 1
-                    </h3>
-                    <p class="tw-mt-2 tw-text-gray-400">
-                        Lorem ipsum dolor sit amet consectetur adipisicing elit.
-                        Ab, explicabo!
-                    </p>
-                    <span>
-                        <span>Learn more</span>
-                        <i class="bi bi-arrow-right"></i>
-                    </span>
-                </a>
-                <a
-                    href=""
-                    class="tw-flex tw-h-[400px] tw-w-[350px] tw-flex-col tw-gap-2 tw-overflow-clip tw-rounded-lg tw-border-[#333a44] tw-bg-[#1d2127] tw-border-[1px] tw-p-4 tw-shadow-xl max-lg:tw-w-[300px]"
-                >
-                    <div
-                        class="tw-h-[200px] tw-w-full tw-overflow-hidden tw-rounded-md"
-                    >
-                        <img
-                            src="./assets/images/home/mountain.jpg"
-                            alt="article image"
-                            class="tw-h-full tw-w-full tw-object-cover"
-                            srcset=""
-                        />
-                    </div>
-                    <h3 class="tw-text-2xl tw-font-semibold max-md:tw-text-xl">
-                        Article 2
-                    </h3>
-                    <p class="tw-mt-2 tw-text-gray-400">
-                        Lorem ipsum dolor sit amet consectetur adipisicing elit.
-                        Ab, explicabo!
-                    </p>
-                    <span>
-                        <span>Learn more</span>
-                        <i class="bi bi-arrow-right"></i>
-                    </span>
-                </a>
-                <a
-                    href=""
-                    class="tw-flex tw-h-[400px] tw-w-[350px] tw-flex-col tw-gap-2 tw-overflow-clip tw-rounded-lg tw-border-[#333a44] tw-bg-[#1d2127] tw-border-[1px] tw-p-4 tw-shadow-xl max-lg:tw-w-[300px]"
-                >
-                    <div
-                        class="tw-h-[200px] tw-w-full tw-overflow-hidden tw-rounded-md"
-                    >
-                        <img
-                            src="./assets/images/home/photography.jpg"
-                            alt="article image"
-                            class="tw-h-full tw-w-full tw-object-cover"
-                            srcset=""
-                        />
-                    </div>
-                    <h3 class="tw-text-2xl tw-font-semibold max-md:tw-text-xl">
-                        Article 3
-                    </h3>
-                    <p class="tw-mt-2 tw-text-gray-400">
-                        Lorem ipsum dolor sit amet consectetur adipisicing elit.
-                        Ab, explicabo!
-                    </p>
-                    <span>
-                        <span>Learn more</span>
-                        <i class="bi bi-arrow-right"></i>
-                    </span>
-                </a>
-            </div>
-        </section>
-        -->
-
-        <!-- newsletter signup
-        <section
-            class="tw-flex tw-w-full tw-flex-col tw-place-content-center tw-place-items-center tw-gap-[10%] tw-p-[5%] tw-px-[10%]"
-        >
-            <div
-                class="tw-flex tw-w-full tw-flex-col tw-place-content-center tw-place-items-center tw-gap-3"
-            >
-                <h2 class="tw-text-2xl tw-text-primary max-md:tw-text-xl">
-                    Special Newsletter signup
-                </h2>
-                <h2 class="tw-text-xl max-md:tw-text-lg">
-                    Keep yourself updated
-                </h2>
-
-                <div
-                    class="tw-flex tw-h-[60px] tw-place-items-center tw-gap-2 tw-overflow-hidden tw-p-2"
-                >
-                    <input
-                        type="email"
-                        class="input tw-h-full tw-w-full tw-p-2 tw-outline-none"
-                        placeholder="email"
-                    />
-                    <a
-                        class="btn tw-transition-colors tw-duration-[0.3s]"
-                        href=""
-                    >
-                        Signup
-                    </a>
-                </div>
-            </div>
-        </section>
-        -->
 
         <footer
             class="tw-mt-auto tw-flex tw-w-full tw-place-content-around tw-gap-3 tw-p-[5%] tw-px-[10%] tw-text-white max-md:tw-flex-col"
@@ -762,40 +372,27 @@
             >
                 <img
                     src="./assets/logo/logo.png"
-                    alt="logo"
+                    alt="thawts logo"
                     srcset=""
                     class="tw-max-w-[120px]"
                 />
-                <div>
-                    Insert St,
-                    <br />
-                    123 Example Town,
-                    <br />
-                    Example Country
+                <div class="tw-text-gray-400 tw-text-sm tw-text-center">
+                    Thought capture and review.<br/>Free &amp; open source.
                 </div>
-                <div class="tw-mt-3 tw-text-lg tw-font-semibold">Follow us</div>
                 <div class="tw-flex tw-gap-4 tw-text-2xl">
-                    <a href="https://github.com/thawts" aria-label="Github">
+                    <a href="https://github.com/thawts" aria-label="GitHub">
                         <i class="bi bi-github"></i>
-                    </a>
-                    <a
-                        href="https://linkedin.com/company/thawts"
-                        class="tw-h-[40px] tw-w-[40px]"
-                        aria-label="Linkedin"
-                    >
-                        <i class="bi bi-linkedin"></i>
                     </a>
                 </div>
             </div>
 
             <div class="tw-flex tw-h-full tw-w-[250px] tw-flex-col tw-gap-4">
-                <h2 class="tw-text-3xl max-md:tw-text-xl">Resources</h2>
+                <h2 class="tw-text-3xl max-md:tw-text-xl">Links</h2>
                 <div class="tw-flex tw-flex-col tw-gap-3 max-md:tw-text-sm">
-                    <a href="#about" class="footer-link">About us</a>
-                    <a href="#faq" class="footer-link">FAQ</a>
-                    <a href="#contact" class="footer-link">Contact Us</a>
-                    <a href="#blogs" class="footer-link">Blogs</a>
-                    <a href="#privacy" class="footer-link">Privacy policy</a>
+                    <a href="https://github.com/thawts/thawts" class="footer-link">GitHub</a>
+                    <a href="https://github.com/thawts/thawts/releases" class="footer-link">Releases</a>
+                    <a href="https://github.com/thawts/thawts/issues" class="footer-link">Issues</a>
+                    <a href="https://github.com/thawts/thawts/blob/main/LICENSE" class="footer-link">MIT License</a>
                 </div>
             </div>
         </footer>
